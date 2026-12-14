@@ -1,0 +1,12 @@
+[package]
+name = "pumpkin-plugin-api"
+version = "0.3.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+wit-bindgen = { version = "0.64.1", default-features = false, features = ["macros", "async"] }
+tracing = { version = "0.1.44", default-features = false, features = ["std", "attributes"] }
+postcard = { version = "1.2", default-features = false, features = ["alloc"] }
+tracing-serde-structured = { version = "0.4", default-features = false }
+serde_json = { version = "1.0", default-features = false, features = ["std"] }
